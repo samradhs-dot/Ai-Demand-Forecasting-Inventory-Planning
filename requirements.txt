@@ -1,0 +1,8 @@
+# Install in a virtual environment using Python 3.13 (64-bit).
+# Actual installed versions are recorded in outputs/validation.json after a build.
+numpy>=2.2,<3.0
+pandas>=2.2.3,<3.0
+scikit-learn>=1.6,<2.0
+xgboost>=3.0,<4.0
+streamlit>=1.52,<2.0
+plotly>=6.0,<7.0

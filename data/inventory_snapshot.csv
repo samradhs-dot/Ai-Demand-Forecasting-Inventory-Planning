@@ -1,0 +1,6 @@
+sku,product,lead_time_days,on_hand,order_cost,unit_cost,annual_holding_rate,on_order,backorders
+GB100,Garden Storage Box,14,240,80,32,0.24,0,0
+PC200,Patio Chair Set,10,35,100,55,0.24,0,0
+OC300,Outdoor Cabinet,21,800,95,70,0.24,0,0
+DB400,Deck Box,7,280,75,40,0.24,0,0
+GS500,Garden Shed,14,0,140,150,0.24,0,0

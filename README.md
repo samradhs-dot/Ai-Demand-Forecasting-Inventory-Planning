@@ -37,4 +37,4 @@ These results come from a Windows run with Python 3.13.17. WMAPE divides total a
 
 ## Development
 
-The case study drew on a staffing team's outline. AI generated the implementation. Samradh Ganesh Shetty ran the tests on Windows, checked the dashboard scenarios and verified the CSV export in Excel.
+This case study uses synthetic data. The project was implemented in Python, tested on Windows, and the dashboard scenarios and CSV export were verified in Excel.
